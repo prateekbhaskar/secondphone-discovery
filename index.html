@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>SecondPhone</title>
+<style>body{font:16px system-ui,sans-serif;margin:3rem auto;max-width:32rem;padding:0 1rem;color:#222}a{color:#0b5cad}</style>
+</head>
+<body>
+<p>Opening SecondPhone&hellip;</p>
+<p>If nothing happens, open <a id="go" href="https://essay-moderate-glow-sisters.trycloudflare.com/">https://essay-moderate-glow-sisters.trycloudflare.com</a>.</p>
+<script>
+(function () {
+  var fallback = "https://essay-moderate-glow-sisters.trycloudflare.com";
+  function go(url) { location.replace(url.replace(/\/+$/, '') + '/'); }
+  var timer = setTimeout(function () { go(fallback); }, 4000);
+  fetch("https://raw.githubusercontent.com/prateekbhaskar/secondphone-discovery/main/discovery.json" + '?t=' + Date.now(), { cache: 'no-store' })
+    .then(function (r) { return r.json(); })
+    .then(function (m) {
+      clearTimeout(timer);
+      var url = typeof m.serverUrl === 'string' && /^https:\/\//.test(m.serverUrl) ? m.serverUrl : fallback;
+      document.getElementById('go').href = url + '/';
+      go(url);
+    })
+    .catch(function () { clearTimeout(timer); go(fallback); });
+})();
+</script>
+</body>
+</html>
