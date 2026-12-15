@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "revision": 49,
-  "serverUrl": "https://reported-direct-deemed-lookup.trycloudflare.com",
+  "revision": 50,
+  "serverUrl": "https://aged-cdt-conversations-presented.trycloudflare.com",
   "fallbackServerUrls": [],
-  "updatedAt": "2026-12-15T21:46:02.852Z",
-  "signature": "MEUCIFT2R9s3QdI6P3h/SpCQSeWoDkclmpXU/TdMmLMAQU2SAiEA9gXYpnTxu+JsnK64oy9jJ1Wj4yjTmM9lvbsCzFsLWT8="
+  "updatedAt": "2026-12-15T23:41:06.994Z",
+  "signature": "MEUCIQCNYKj7Qk/UwLWXVpnzhOSgxi6OjAzl619yw31UHKdkWQIgKnrWDHeuAdE4e30DC1DHYA8ie3ckuNLnG29fC5TPppA="
 }
