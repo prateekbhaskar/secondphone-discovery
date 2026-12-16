@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "revision": 50,
-  "serverUrl": "https://aged-cdt-conversations-presented.trycloudflare.com",
+  "revision": 51,
+  "serverUrl": "https://upload-gba-star-ddr.trycloudflare.com",
   "fallbackServerUrls": [],
-  "updatedAt": "2026-12-15T23:41:06.994Z",
-  "signature": "MEUCIQCNYKj7Qk/UwLWXVpnzhOSgxi6OjAzl619yw31UHKdkWQIgKnrWDHeuAdE4e30DC1DHYA8ie3ckuNLnG29fC5TPppA="
+  "updatedAt": "2026-12-16T00:33:47.050Z",
+  "signature": "MEQCH0XLicwWHJuLLopvNj1gPcFYKVOHyIdKIP55GupnZ64CIQDV3orzvDVsq7ZefWQFdza+fE4yOtOTelqHMM2oSmW65A=="
 }
