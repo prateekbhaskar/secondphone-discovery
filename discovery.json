@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "revision": 60,
-  "serverUrl": "https://merchant-migration-valid-prevention.trycloudflare.com",
+  "revision": 61,
+  "serverUrl": "https://envelope-mpg-juice-section.trycloudflare.com",
   "fallbackServerUrls": [],
-  "updatedAt": "2026-12-18T21:46:08.455Z",
-  "signature": "MEYCIQC6Fki4GNZPP6RTTRcN65UO1kU+he601hwixhcAVGo37wIhALiMkk1/jK3zNr5D5OMXtzsYoMxNzaXjFoNf84HYY1wY"
+  "updatedAt": "2026-12-18T21:46:28.254Z",
+  "signature": "MEUCIA217OSh44znlXcTnJWJBQyyOOawVmP2TO1bDFMEi1FiAiEAueTMXKctLS9YSSp1Yaary7fpJvIJx0+uxOlmEqN0H9o="
 }
