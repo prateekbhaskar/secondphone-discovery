@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "revision": 59,
-  "serverUrl": "https://thomas-seeds-autumn-dana.trycloudflare.com",
+  "revision": 60,
+  "serverUrl": "https://merchant-migration-valid-prevention.trycloudflare.com",
   "fallbackServerUrls": [],
-  "updatedAt": "2026-12-18T14:23:58.581Z",
-  "signature": "MEUCIQCRUr558ahx2QhJUDQa64MMqJ4IkelEvXPZyzBSytAmAAIgDSxcnj0zH4VP5rl2qBMcU/HetJExbDlRXPnIrJGaiaI="
+  "updatedAt": "2026-12-18T21:46:08.455Z",
+  "signature": "MEYCIQC6Fki4GNZPP6RTTRcN65UO1kU+he601hwixhcAVGo37wIhALiMkk1/jK3zNr5D5OMXtzsYoMxNzaXjFoNf84HYY1wY"
 }
